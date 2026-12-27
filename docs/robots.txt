@@ -1,0 +1,8 @@
+# Robots.txt
+
+User-agent: *
+Disallow: /impressum.html
+Disallow: /img/
+Disallow: /privacypolicy.html
+
+Sitemap: https://raphaelmack.com/sitemap.xml
