@@ -1,0 +1,5 @@
+#!/bin/sh
+# Rebuild the published site so docs/ always matches the source.
+set -e
+npm run build
+git add -A docs

@@ -1,0 +1,274 @@
+@font-face {
+  font-family: 'Lato';
+  font-weight: 400;
+  font-display: swap;
+  src: url('./assets/lato-regular.woff2') format('woff2');
+}
+
+:root {
+  --accent: #fcac45;
+  --background: #505156;
+  --footer: #222;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--footer);
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font: 18px/1.43 'Lato', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  animation: fade-in 2s;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Header */
+.header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 1;
+  padding: 20px 26px;
+  transition: all 0.8s;
+}
+
+.header--scrolled {
+  padding: 0 0 0 16px;
+  background: rgb(80 81 86 / 0.8);
+}
+
+.header a {
+  display: inline-block;
+  padding: 15px;
+  color: #fff;
+  font-size: 22px;
+  font-weight: 900;
+  line-height: 20px;
+  text-transform: uppercase;
+}
+
+/* Hero */
+.hero {
+  height: 100vh;
+  background: var(--background) url('./assets/background.jpg') center / cover no-repeat fixed;
+  color: #cfcfcf;
+  cursor: default;
+  user-select: none;
+}
+
+.hero__content {
+  padding: 20% 15px 0 calc(50% + 15px);
+}
+
+.hero h1 {
+  margin: 20px 0 10px;
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.hero h1 strong {
+  color: var(--accent);
+  font-weight: 900;
+}
+
+.hero p {
+  margin: 0 0 20px;
+  color: #e3e3e3;
+  line-height: 1.4;
+  opacity: 0.8;
+}
+
+.social {
+  display: inline-flex;
+  gap: 30px;
+}
+
+.social a {
+  color: rgb(255 255 255 / 0.6);
+  transition: color 0.25s ease-in-out;
+}
+
+.social:hover a {
+  color: rgb(255 255 255 / 0.2);
+}
+
+.social a:hover,
+.social a:focus-visible {
+  color: #fff;
+}
+
+.icon {
+  display: block;
+  height: 27px;
+  fill: currentColor;
+}
+
+/* Footer */
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px 80px;
+  padding: 120px 40px;
+  background: var(--footer);
+  color: #e3e3e3;
+}
+
+/* Legal texts, as a dialog and as standalone pages */
+.legal {
+  width: min(600px, calc(100% - 20px));
+  padding: 0;
+  border: 1px solid rgb(0 0 0 / 0.2);
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 5px 15px rgb(0 0 0 / 0.5);
+  color: #000;
+  font-size: 12px;
+  overflow-wrap: break-word;
+}
+
+.legal--dialog {
+  max-height: calc(100dvh - 60px);
+  overflow-y: auto;
+}
+
+.legal--dialog::backdrop {
+  background: rgb(0 0 0 / 0.5);
+}
+
+.legal--page {
+  margin: 30px auto;
+}
+
+.legal__header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+  border-bottom: 1px solid #e5e5e5;
+  border-radius: 6px 6px 0 0;
+  background: #fff;
+}
+
+.legal__close {
+  padding: 0 5px;
+  border: 0;
+  background: none;
+  color: #666;
+  font: 700 27px/1 'Lato', sans-serif;
+  cursor: pointer;
+}
+
+.legal__close:hover {
+  color: #000;
+}
+
+.legal__body {
+  padding: 15px;
+}
+
+.legal h2,
+.legal h3,
+.legal h4,
+.legal h5 {
+  margin: 10px 0;
+  font-weight: 500;
+  line-height: 1.43;
+  text-transform: uppercase;
+}
+
+.legal h2 {
+  margin: 0;
+}
+
+.legal h2,
+.legal h3,
+.legal h4 {
+  font-size: 18px;
+}
+
+.legal h5 {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.legal p {
+  margin: 0 0 10px;
+}
+
+.legal ul {
+  margin: 0 0 10px;
+  padding-left: 20px;
+}
+
+.legal__body a {
+  color: #b86a00;
+  text-decoration: underline;
+}
+
+@media (max-width: 767px) {
+  .hero__content {
+    padding-left: calc(25% + 15px);
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 500px) and (max-width: 767px) and (orientation: portrait) {
+  .hero__content {
+    padding-top: 30%;
+    padding-left: calc(32.5% + 15px);
+  }
+}
+
+@media (min-width: 500px) and (max-width: 767px) and (orientation: landscape) {
+  .hero__content {
+    padding-left: calc(47.5% + 15px);
+  }
+}
+
+/* iPad portrait */
+@media (width: 768px) and (orientation: portrait) {
+  .hero__content {
+    padding-top: 30%;
+    padding-left: calc(55% + 15px);
+  }
+}
+
+@media (max-width: 499px) {
+  .hero__content {
+    padding-top: 60%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  body {
+    animation: none;
+  }
+}
