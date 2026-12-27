@@ -1,1 +1,0 @@
-import{i,n,t}from"./render-DfiSF5IW.js";import{t as r}from"./LegalPage-DnRVoov-.js";var e=i();t(e.jsx(r,{document:n}));

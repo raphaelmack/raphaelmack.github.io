@@ -8,6 +8,7 @@ export default defineConfig({
   build: {
     // GitHub Pages publishes this folder from master.
     outDir: 'docs',
+    assetsDir: 'static',
     emptyOutDir: true,
     rolldownOptions: {
       input: ['index.html', 'impressum.html', 'privacypolicy.html'],

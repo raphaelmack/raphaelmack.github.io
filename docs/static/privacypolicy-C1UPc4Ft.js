@@ -1,0 +1,1 @@
+import{i,r,t}from"./render-ByDEgUSO.js";import{t as n}from"./LegalPage-BQAj19Fw.js";var e=i();t(e.jsx(n,{document:r}));
